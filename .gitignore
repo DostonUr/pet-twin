@@ -1,0 +1,6 @@
+site/model/
+site/lib/
+site/data/photos/
+site/data/samples/
+site/data/pets.json
+__pycache__/
